@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Env Files (CRITICAL: Do not leak secrets)
+.env
+client/.env
+server/.env
+.env.local
+.env.*.local
+
+# Production Builds
+client/dist/
+client/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+server/logs/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker local files
+docker-compose.override.yml
